@@ -1,6 +1,6 @@
 # Build Your Own Git
 
-[![shipthatcode — Build Your Own Git](https://api.shipthatcode.com/cert/4d7e91cf6ac2dcdc66ea0a3ab9e21446.svg)](https://shipthatcode.com/courses/build-git)
+[![shipthatcode — Build Your Own Git](https://api.shipthatcode.com/cert/4d7e91cf6ac2dcdc66ea0a3ab9e21446.svg)](https://shipthatcode.com/courses/build-git) 
 
 My working repo for [Build Your Own Git](https://shipthatcode.com/courses/build-git) on [shipthatcode.com](https://shipthatcode.com) — built lesson by lesson in my own editor.
 
